@@ -6,21 +6,32 @@ on:
     workflows: ["Convert Excel to JSON"]
     types:
       - completed
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-and-copy-json
+  cancel-in-progress: false
 
 jobs:
   merge-and-copy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
         with:
-          fetch-depth: 0   # required to push to multiple branches
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.x'
+          python-version: '3.12'
 
       - name: Run JSON merge script
         env:
@@ -36,20 +47,28 @@ jobs:
           git config user.email 'amandeep.bhathal@gov.bc.ca'
 
           git add export/*.json
-          git commit -m "Update merged JSON output" || echo "No changes to commit"
 
-          git push origin HEAD:main
+          if ! git diff --cached --quiet; then
+            git commit -m "Update merged JSON output"
+            git push origin HEAD:main
+          else
+            echo "No changes to commit"
+          fi
 
       # ---------- Copy export folder to prod ----------
       - name: Copy export folder to prod branch
         run: |
           git fetch origin prod
 
-          git checkout prod
+          git checkout -B prod origin/prod
 
           git checkout main -- export/
 
           git add export/
-          git commit -m "Deploy export JSON files" || echo "No changes to commit"
 
-          git push origin prod
+          if ! git diff --cached --quiet; then
+            git commit -m "Deploy export JSON files"
+            git push origin prod
+          else
+            echo "No changes to deploy"
+          fi
