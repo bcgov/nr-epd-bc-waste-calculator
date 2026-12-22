@@ -560,6 +560,32 @@
         "PreviousYearPerCapitaDisposal": 642,
         "PreviousYearTotalDisposal": 40039,
         "EstimatedNumberOfHouseholds": 27690,
+        "Facilities": [
+            {
+                "InRegionDisposalFacility": "Sicamous Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 514,
+                "SGC": 39000
+            },
+            {
+                "InRegionDisposalFacility": "Salmon Arm Landfil",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 5479,
+                "SGC": 39001
+            },
+            {
+                "InRegionDisposalFacility": "Revelstoke Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 15821,
+                "SGC": 39002
+            },
+            {
+                "InRegionDisposalFacility": "Golden Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 17006,
+                "SGC": 39003
+            }
+        ],
         "Associated_Areas": [
             {
                 "SGC": 39007,
@@ -984,6 +1010,56 @@
         "PreviousYearPerCapitaDisposal": 626,
         "PreviousYearTotalDisposal": 25958,
         "EstimatedNumberOfHouseholds": 17468,
+        "Facilities": [
+            {
+                "InRegionDisposalFacility": "Iskut Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 4612,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Rosswood Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 5511,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Meziadin Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 15681,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Hazelton Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 17226,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Forceman Ridge Landfill",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 17227,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Kitimat Landfill",
+                "Owner": "Municipality",
+                "AuthorizationNumber": 3608,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "Dease Lake landfill",
+                "Owner": "Private Firm",
+                "AuthorizationNumber": 5425,
+                "SGC": 49000
+            },
+            {
+                "InRegionDisposalFacility": "New Aiyansh Landfill",
+                "Owner": "Municipality",
+                "AuthorizationNumber": 11936,
+                "SGC": 49000
+            }
+        ],
         "Associated_Areas": [
             {
                 "SGC": 49022,
@@ -1834,6 +1910,50 @@
         "PreviousYearPerCapitaDisposal": 493,
         "PreviousYearTotalDisposal": 78299.88,
         "EstimatedNumberOfHouseholds": 67291,
+        "Facilities": [
+            {
+                "InRegionDisposalFacility": "Mission Flats Landfill",
+                "Owner": "Municipality",
+                "AuthorizationNumber": 3328,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Heffley Creek",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 3447,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Lower Nicola",
+                "Owner": "Regional District",
+                "AuthorizationNumber": 4465,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Barnhartvale Landfill",
+                "Owner": "Municipality",
+                "AuthorizationNumber": 4778,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Kamloops Resource Recovery Center (Owl Road)",
+                "Owner": "Municipality",
+                "AuthorizationNumber": 5910,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Campbell Hill Landfill",
+                "Owner": "Private Firm",
+                "AuthorizationNumber": 107189,
+                "SGC": 33000
+            },
+            {
+                "InRegionDisposalFacility": "Grassland Organics & Tk'umlups te Secwepemc",
+                "Owner": "Private Firm",
+                "AuthorizationNumber": 6135148,
+                "SGC": 33000
+            }
+        ],
         "Associated_Areas": [
             {
                 "SGC": 33019,
