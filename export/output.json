@@ -215,7 +215,7 @@
     ]
   },
   {
-    "Member": "Columbia Shuswap",
+    "Member": "Columbia-Shuswap",
     "Facilities": [
       {
         "InRegionDisposalFacility": "Sicamous Landfill",
@@ -377,7 +377,7 @@
     ]
   },
   {
-    "Member": "Kitimat Stikine",
+    "Member": "Kitimat-Stikine",
     "Facilities": [
       {
         "InRegionDisposalFacility": "Iskut Landfill",
@@ -652,7 +652,7 @@
     ]
   },
   {
-    "Member": "Thompson Nicola",
+    "Member": "Thompson-Nicola",
     "Facilities": [
       {
         "InRegionDisposalFacility": "Mission Flats Landfill",
